@@ -1,61 +1,27 @@
-<div align="center">
-
-### 이원준 · Wonjun Lee
+# 이원준 · Wonjun Lee
 
 **Backend Developer**
 
-Java와 Spring Boot로 백엔드 서비스를 개발합니다.<br>
-산업공학의 데이터·최적화 관점을 서비스의 판단과 운영 흐름으로 연결합니다.
+Java와 Spring Boot로 백엔드 서비스를 개발합니다. 산업공학에서 배운 데이터 분석과 모델링을 추천·리포트 같은 서비스 기능에 적용합니다.
 
-<img src="./assets/focus.svg" alt="주요 분야: Java, Spring Boot, Data &amp; AI" width="294" height="28">
+## 대표 프로젝트
 
-[Email](mailto:dnjswns041797@gmail.com) · [Projects](#selected-projects) · [Solved.ac](https://solved.ac/dnjswns041797)
+### [Step-up Backend](https://github.com/WJLee0417/LWJ_Backend)
 
-</div>
+Servlet/JSP·JDBC 게시판을 Spring Boot로 전환했습니다. 세션 로그인과 작성자 권한 규칙을 유지하면서 데이터 접근은 JPA로 옮기고, 스키마 변경은 Flyway로 관리했습니다.
 
----
+### [SSAFIT PlayList](https://github.com/WJLee0417/SSAFIT_Playlist)
 
-### Selected Projects
+러닝 케이던스와 음악 BPM 등을 바탕으로 곡을 추천하는 팀 프로젝트입니다. 러닝 기록을 집계해 요약 리포트를 제공하며, 외부 언어 모델을 사용할 수 없을 때도 집계 기반 요약을 볼 수 있습니다.
 
-**01 · [Step-up Backend](https://github.com/WJLee0417/LWJ_Backend)**  
-Servlet/JDBC 기반 게시판을 Spring Boot로 전환하며 인증·권한·데이터 계층을 재설계했습니다.  
-<sub>Java · Spring Boot · Spring Security · JPA · MySQL · Flyway</sub>
+### [Franchise Recommendation DB](https://github.com/WJLee0417/Franchise_Recommendation_DB)
 
-**02 · [Franchise Recommendation DB](https://github.com/WJLee0417/Franchise_Recommendation_DB)**  
-상권·점포·프랜차이즈 데이터를 관계형 DB로 연결하고 유사 상권 기반 추천 흐름을 구현했습니다.  
-<sub>Python · MySQL · SQL · Data Modeling · Docker Compose</sub>
+상권·업종·프랜차이즈 데이터를 MySQL로 연결하고, 코사인 유사도로 찾은 상권의 업종 성과를 추천에 반영했습니다. Docker Compose와 합성 시드로 추천 흐름을 재현할 수 있습니다.
 
-**03 · [AI & Machine Learning Study](https://github.com/WJLee0417/LWJ_AI_ML_Study)**  
-데이터 품질 확인부터 모델 평가·임계값 정책·FastAPI 서빙까지 재현 가능한 실험 흐름을 정리했습니다.  
-<sub>Python · Pandas · scikit-learn · PyTorch · Hugging Face · FastAPI</sub>
+## 기술과 배경
 
-### Tech Stack
+- **백엔드** · Java, Spring Boot, Spring Security, Spring Data JPA
+- **데이터** · MySQL, SQL, Flyway, Python, Pandas
+- **교육** · SSAFY 15기 Java 트랙 · 아주대학교 산업공학 학사
 
-| Focus | Technologies |
-| :--- | :--- |
-| **Backend** | Java · Spring Boot · Spring Data JPA · Spring Security · REST API |
-| **Database** | MySQL · SQL · Flyway · Data Modeling |
-| **Data / AI** | Python · Pandas · scikit-learn · PyTorch · Hugging Face |
-| **Engineering** | Git · GitHub Actions · Docker |
-
-### Background
-
-**SSAFY 15th · Java Track**  
-<sub>2026.01 — 2026.12</sub>  
-Java · Spring Boot · Web · AI/Data 프로젝트
-
-**Ajou University**  
-<sub>B.S. in Industrial Engineering</sub>
-
-<details>
-<summary>Problem Solving · Baekjoon &amp; Solved.ac</summary>
-
-<br>
-
-[![이원준의 Solved.ac 프로필](https://mazassumnida.wtf/api/v2/generate_badge?boj=dnjswns041797)](https://solved.ac/dnjswns041797)
-
-</details>
-
----
-
-<sub>Contact · <a href="mailto:dnjswns041797@gmail.com">dnjswns041797@gmail.com</a></sub>
+[AI & Machine Learning Study](https://github.com/WJLee0417/LWJ_AI_ML_Study) · [Solved.ac](https://solved.ac/dnjswns041797) · [이메일](mailto:dnjswns041797@gmail.com)
